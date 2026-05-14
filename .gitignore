@@ -1,0 +1,8 @@
+echo "venv/
+__pycache__/
+*.pyc
+.env
+*.zip
+.DS_Store
+celerybeat-schedule
+" > .gitignore
